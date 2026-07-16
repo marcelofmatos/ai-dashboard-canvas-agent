@@ -11,16 +11,24 @@ FROM node:20-slim AS frontend
 
 WORKDIR /app
 
-COPY package.json ./
+# Upstream ships a pnpm lockfile (lockfileVersion 9.0). Install with pnpm and the
+# FROZEN lockfile so the exact, mutually-compatible dependency versions upstream
+# validated are used (plain `npm install` resolves newer `^`-ranged versions of
+# @copilotkit/runtime vs @ag-ui/client that break the build's type-check).
+RUN npm install -g pnpm@9
+
+COPY package.json pnpm-lock.yaml ./
 # --ignore-scripts skips the "postinstall" hook that would bootstrap the Python
 # agent venv (the agent deps are installed separately in stage 2 via pip).
-RUN npm install --ignore-scripts
+# --node-linker=hoisted yields a flat node_modules (like npm), robust to
+# cross-stage COPY and to `next start` at runtime.
+RUN pnpm install --frozen-lockfile --ignore-scripts --node-linker=hoisted
 
 COPY src/ ./src/
 COPY public/ ./public/
 COPY next.config.ts tsconfig.json postcss.config.mjs components.json ./
 
-RUN npm run build
+RUN pnpm run build
 
 # ── Stage 2: Production runner (Python agent + Node frontend) ──────────────────
 FROM python:3.12-slim AS runner
