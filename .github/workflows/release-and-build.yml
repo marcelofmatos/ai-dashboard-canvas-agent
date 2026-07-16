@@ -200,7 +200,7 @@ jobs:
             org.opencontainers.image.title=AI Dashboard Canvas Agent (Docker)
             org.opencontainers.image.description=Dockerized generative-UI dashboard agent (Next.js + CopilotKit/AG-UI + Google ADK) from awesome-llm-apps
             org.opencontainers.image.vendor=marcelofmatos
-            org.opencontainers.image.licenses=Apache-2.0
+            org.opencontainers.image.licenses=MIT
 
       - name: 🚀 Build and push Docker image
         uses: docker/build-push-action@v7

@@ -5,7 +5,7 @@ que monta e edita um painel interativo por conversa: fixa métricas e desenha gr
 (linha/barra/pizza) num canvas, buscando dados na web via um sub-agente de busca do Google.
 Front **Next.js** com **CopilotKit** + **AG-UI** e agente **Google ADK/FastAPI** (Gemini).
 
-- **Upstream (Apache-2.0):** [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — `generative_ui_agents/ai-dashboard-canvas-agent`
+- **Upstream:** [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — `generative_ui_agents/ai-dashboard-canvas-agent`
 - **Imagem:** `ghcr.io/marcelofmatos/ai-dashboard-canvas-agent`
 - **Stack Portainer:** [`marcelofmatos/portainer-stacks`](https://github.com/marcelofmatos/portainer-stacks) → `dashboard-canvas/`
 
@@ -49,4 +49,4 @@ docker build -t ghcr.io/marcelofmatos/ai-dashboard-canvas-agent:dev .
 
 ## Licença
 
-Código da aplicação sob **Apache-2.0** (do upstream awesome-llm-apps). Ver [LICENSE](LICENSE).
+Código sob **MIT** (licença própria do app; a coleção awesome-llm-apps é Apache-2.0). Ver [LICENSE](LICENSE).

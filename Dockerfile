@@ -1,5 +1,5 @@
 # AI Dashboard Canvas Agent — Docker packaging of the awesome-llm-apps demo
-# Upstream (Apache-2.0): https://github.com/Shubhamsaboo/awesome-llm-apps
+# Upstream: https://github.com/Shubhamsaboo/awesome-llm-apps
 #   generative_ui_agents/ai-dashboard-canvas-agent
 #
 # Combined image: Next.js frontend (:3000) + Google ADK/FastAPI agent (:8000).
@@ -71,7 +71,7 @@ LABEL org.opencontainers.image.title="AI Dashboard Canvas Agent (Docker)" \
       org.opencontainers.image.description="Dockerized generative-UI dashboard agent (Next.js + CopilotKit/AG-UI + Google ADK) from awesome-llm-apps" \
       org.opencontainers.image.source="https://github.com/marcelofmatos/ai-dashboard-canvas-agent" \
       org.opencontainers.image.vendor="marcelofmatos" \
-      org.opencontainers.image.licenses="Apache-2.0"
+      org.opencontainers.image.licenses="MIT"
 
 ENTRYPOINT ["/usr/bin/tini", "--"]
 CMD ["./entrypoint.sh"]
