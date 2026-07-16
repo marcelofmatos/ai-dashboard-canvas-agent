@@ -1,0 +1,14 @@
+.git
+.github
+node_modules
+.next
+agent/.venv
+agent/venv
+**/__pycache__
+*.pyc
+*.egg-info
+.env
+.env.local
+*.log
+.DS_Store
+README.md

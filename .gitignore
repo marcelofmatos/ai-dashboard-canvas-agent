@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.local
+agent/.venv
+agent/venv
+**/__pycache__
+*.pyc
+*.egg-info
+*.log
+.DS_Store
+next-env.d.ts
+*.tsbuildinfo
